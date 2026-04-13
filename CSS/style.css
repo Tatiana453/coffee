@@ -32,18 +32,18 @@ h1{
     color: rgba(3, 150, 100, 0.75);
     text-align: center;
 }
-ul {
+.main > table {
     list-style: none;
     padding: 0;
 }
 
-.main li {
+.main td {
     margin: 100px 0;
     border-bottom: 1px solid #e4bb97; /*Линия сплошная после текста */
     padding-bottom: 60px;
 }
 
-.main li > h2 {
+.main td > h2 {
     font-size: 28px;
     font-weight: 700;
     background-color: #aa8eb8;
@@ -51,7 +51,7 @@ ul {
     text-transform: uppercase;
 }
 
-.main li > p {
+.main td > p {
     color: #454;
     font-weight: 500;
     padding: 0 5px;
@@ -60,7 +60,7 @@ ul {
     line-height: 1.5;
 }
 
-.main li > a {
+.main td > a {
     text-decoration: none;
     color: #214e34;
     font-weight: 600;
