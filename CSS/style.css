@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+.raleway-<uniquifier> {
+              font-family: "Raleway", sans-serif;
+              font-optical-sizing: auto;
+              font-weight: <weight>;
+              font-style: normal;
+          }
+
+*{
+    margin: 0;
+}
+
+body{
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+    background-color: whitesmoke;
+}
+
+.header{
+    height: 400px;
+    background-image: url('../Images/coffee-bgnd.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /*align-content: center;*/
+    padding-top: 133px;
+    box-sizing: border-box;
+}
+h1{
+    font-family: "Covered By Your Grace", cursive;
+    font-size: 100px;
+    color: rgba(3, 150, 100, 0.75);
+    text-align: center;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.main li {
+    margin: 100px 0;
+    border-bottom: 1px solid #e4bb97; /*Линия сплошная после текста */
+    padding-bottom: 60px;
+}
+
+.main li > h2 {
+    font-size: 28px;
+    font-weight: 700;
+    background-color: #aa8eb8;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.main li > p {
+    color: #454;
+    font-weight: 500;
+    padding: 0 5px;
+    text-align: justify;
+    text-indent: 32px;
+    line-height: 1.5;
+}
+
+.main li > a {
+    text-decoration: none;
+    color: #214e34;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
